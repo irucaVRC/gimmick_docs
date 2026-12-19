@@ -4,5 +4,5 @@ sidebar_position: 10
 pagination_next: null
 ---
 
-## [1.0.0] - 2026-12-??
+## [1.0.0] - 2026-12-19
 公開
